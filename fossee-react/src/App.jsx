@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import Statistics from "./components/Statistics";
+import ProfileStats from "./components/ProfileStats";
 import "./App.css";
 
 function App() {
@@ -9,7 +10,9 @@ function App() {
   return (
     <div>
       <Navbar />
-      {page === "/statistics" ? <Statistics /> : <Home />}
+      {page === "/statistics" && <Statistics />}
+      {page === "/profile" && <ProfileStats />}
+      {page !== "/statistics" && page !== "/profile" && <Home />}
     </div>
   );
 }
