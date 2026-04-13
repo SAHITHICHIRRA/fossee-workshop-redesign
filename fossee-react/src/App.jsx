@@ -1,14 +1,12 @@
 import Navbar from "./components/Navbar";
+import Home from "./components/Home";
 import "./App.css";
 
 function App() {
   return (
     <div>
       <Navbar />
-      <main style={{ padding: "20px" }}>
-        <h1>Welcome to FOSSEE Workshops</h1>
-        <p>Use the navigation above to explore workshops.</p>
-      </main>
+      <Home />
     </div>
   );
 }
